@@ -1,6 +1,8 @@
-Write a program to distinguish between a network as a matrix, a network as an edge list, 
-and a network as a sociogram (or "network graph") 
-using 3 distinct networks representatives of each.
+Write a program to compute the following for a given a network:
+(i) the number of edges; (ii) number of nodes; 
+(iii) degree of the node;(iv) node with the lowest degree; 
+(v) the adjacency list; (vi) matrix of the graph.
+
 
 install.packages("igraph")
 library(igraph)
