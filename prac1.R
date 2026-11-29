@@ -1,3 +1,7 @@
+Write a program to distinguish between a network as a matrix, a network as an edge list, 
+and a network as a sociogram (or "network graph") 
+using 3 distinct networks representatives of each.
+
 install.packages("igraph")
 library(igraph)
 
