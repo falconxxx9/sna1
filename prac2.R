@@ -1,3 +1,8 @@
+Perform following tasks:
+(i) View data collection forms and/or import one-mode/two-mode datasets; 
+(ii) Basic Networks matrices transformations[Dataset]
+
+
 library(sna)
 library(igraph)
 getwd()
