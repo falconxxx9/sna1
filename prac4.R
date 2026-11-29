@@ -1,3 +1,8 @@
+For a given network find the following:
+(i) Length of the shortest path from a given node to another node;
+(ii) the density of the graph;
+
+
 # Create weighted adjacency matrix
 matt <- as.matrix(read.table(text = "node A B C D
 A 7 5 0 0
