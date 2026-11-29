@@ -1,3 +1,8 @@
+Compute the following node level measures:
+(i) Density; (ii) Degree; (iii) Reciprocity; 
+(iv) Transitivity; (v) Centralization; (vi) Clustering.
+
+
 install.packages(c("igraph", "igraphdata"))
 library(igraph)
 library(igraphdata)
