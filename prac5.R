@@ -1,3 +1,7 @@
+Write a program to distinguish between a network as a matrix, 
+a network as an edge list, and a network as a sociogram (or "network graph") 
+using 3 distinct networks representatives of each.
+
 # Define directed social network using graph_from_literal()
 ng <- graph_from_literal(
   Aarav++Gaurav,
